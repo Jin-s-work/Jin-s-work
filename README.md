@@ -1,14 +1,20 @@
 
 # Sangwoo Jin 
 
+추천시스템과 iOS 앱을 개발했고, 지금은 AI 서비스와 백엔드를 만듭니다.
+
 ## School
 - Sogang Univ
 - Major in Mathematics and Computer Science 📝💻   
 
 ## Portfolio
-Sites : https://royces.space/
-Notion Link : https://app.notion.com/p/2026-4307cb2672e580fca056fffd3c296cad?source=copy_link
-Certificate : SQLD, TOEIC 920, OPIC IH
+
+[개인 사이트](https://royces.space/) · [Notion 포트폴리오](https://app.notion.com/p/2026-4307cb2672e580fca056fffd3c296cad?source=copy_link)
+
+- [Whet](https://github.com/Jin-s-work/skill-cabinet) · 스킬 설명을 바꾸기 전후에 AI가 어떤 도구를 고르는지 비교합니다.
+- [고잉](https://github.com/Jin-s-work/Travel-Agent) · 여행 예약에 관해 질문하면 답과 함께 근거가 된 메일을 보여줍니다.
+
+**자격·어학**　SQLD · TOEIC 920 · OPIc IH
 
 ## Problem Solving
 
@@ -29,10 +35,11 @@ Certificate : SQLD, TOEIC 920, OPIC IH
 - 2022.01 - 2022.02 2022 삼성 SDS 동계 알고리즘 특강 (C++) 
 - 2022.01 - 2022.06 네이버 AI Tech 부스트캠프 (추천시스템)
 - 2023.03 - 2023.08 Apple Developer Academy @POSTECH (iOS Developer)
+- 2026.09 - 현재 Salesforce AI·데이터 전문과정
 
 ## Awards 🏆
-- 🥈 2021.08  SUAPC 2021 Summer (2021 OO지역 대학생 프로그래밍 대회 동아리 연합 여름 대회) (2위 / 56팀, 현대오토Forever상)
-- 🥇 2022.02  SUAPC 2022 Winter (2022 OO지역 대학생 프로그래밍 대회 동아리 연합 겨울 대회) (1위 / 63팀, 현대 auto e;var sang;)
+- 🥈 2021.08  [SUAPC 2021 Summer](https://icpc-sinchon.io/suapc/2021-Summer) · **56팀 중 2위** · 현대오토Forever상
+- 🥇 2022.02  [SUAPC 2022 Winter](https://icpc-sinchon.io/suapc/2022-Winter) · **63팀 중 1위** · 현대 auto e;var sang;
 
 
     
