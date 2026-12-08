@@ -7,7 +7,7 @@
 
 ## Portfolio
 Sites : https://royces.space/
-Notion Link : [[Click here](https://suave-phalange-86d.notion.site/6e962c83eaaa467aae6c6d15af0931c9)](https://app.notion.com/p/2026-4307cb2672e580fca056fffd3c296cad?source=copy_link)
+Notion Link : https://app.notion.com/p/2026-4307cb2672e580fca056fffd3c296cad?source=copy_link
 Certificate : SQLD, TOEIC 920, OPIC IH
 
 ## Problem Solving
