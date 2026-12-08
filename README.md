@@ -9,7 +9,7 @@
 
 ## Portfolio
 
-[![개인 포트폴리오 사이트](https://img.shields.io/badge/Portfolio-176B5D?style=for-the-badge)](https://royces.space/) [![Notion 포트폴리오](https://img.shields.io/badge/Notion-30363D?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/2026-4307cb2672e580fca056fffd3c296cad?source=copy_link)
+[![개인 포트폴리오 사이트](./assets/profile/portfolio.svg)](https://royces.space/) [![Notion 포트폴리오](./assets/profile/notion.svg)](https://app.notion.com/p/2026-4307cb2672e580fca056fffd3c296cad?source=copy_link)
 
 - **[Whet](https://github.com/Jin-s-work/skill-cabinet)** · 스킬 설명을 바꾸기 전후에 AI가 어떤 도구를 고르는지 비교합니다.
 - **[고잉](https://github.com/Jin-s-work/Travel-Agent)** · 여행 예약에 관해 질문하면 답과 함께 근거가 된 메일을 보여줍니다.
