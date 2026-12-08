@@ -59,21 +59,15 @@
 
 | 분야 | 사용 기술 |
 | --- | --- |
-| 데이터 분석·시각화 | `NumPy` `pandas` `W&B` `Tableau` |
-| API·데이터베이스 | `FastAPI` `Node.js` `SQL` `PostgreSQL` `SQLite` `Chroma` |
-| 인프라·부하 테스트 | `Redis` `RabbitMQ` `Docker` `k6` `Prometheus` `Grafana` |
+| 데이터 분석 | `NumPy` `pandas` `W&B` `Tableau` |
+| API · DB | `FastAPI` `Node.js` `SQL` `PostgreSQL` `SQLite` `Chroma` |
+| 인프라 | `Redis` `RabbitMQ` `Docker` `k6` `Prometheus` `Grafana` |
 | iOS·macOS | `SwiftUI` `UIKit` `AppKit` `ARKit` `Core Data` |
-| 웹·크로스플랫폼 | `React` `Flutter` |
+| 웹 · 앱 | `React` `Flutter` |
 
 **언어와 웹 기술**
 
-<img src="https://img.shields.io/badge/Python-3766AB?style=flat-square&logo=Python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=white" alt="C">
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=Swift&logoColor=white" alt="Swift">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/Javascript-ffb13b?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS&logoColor=white" alt="CSS3">
+![Python](https://img.shields.io/badge/Python-3766AB?style=flat-square&logo=Python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=Swift&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white) ![JavaScript](https://img.shields.io/badge/Javascript-ffb13b?style=flat-square&logo=javascript&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS&logoColor=white)
 
 [Github 3D]
 

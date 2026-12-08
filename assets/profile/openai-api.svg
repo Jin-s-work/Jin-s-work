@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100" height="24" viewBox="0 0 100 24" role="img" aria-label="OpenAI API">
-  <rect x=".5" y=".5" width="99" height="23" rx="5" fill="#e9f5ef" stroke="#abcbbd"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="24" viewBox="0 0 115 24" role="img" aria-label="OpenAI API">
+  <rect x=".5" y=".5" width="114" height="23" rx="5" fill="#e9f5ef" stroke="#abcbbd"/>
   <circle cx="12" cy="12" r="3" fill="#20644f"/>
   <text x="22" y="16" fill="#174e3d" font-family="Verdana,Arial,sans-serif" font-weight="600" font-size="12">OpenAI API</text>
 </svg>
